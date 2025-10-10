@@ -6,7 +6,7 @@ int main() {
     int positif = 0, negatif = 0, nol = 0;
     char ulang;
 
-    cout << "=== Program Penghitung Angka Positif, Negatif, dan Nol ===" << endl;
+    cout << "- Program Penghitung Angka Positif, Negatif, dan Nol -" << endl;
 
     do {
         cout << "Masukkan sebuah angka: ";
