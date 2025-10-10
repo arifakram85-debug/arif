@@ -12,3 +12,18 @@ int main() {
         cout << "Masukkan sebuah angka: ";
         cin >> angka;
 
+        if (angka > 0)
+            positif++;
+        else if (angka < 0)
+            negatif++;
+        else
+            nol++;
+
+        cout << "Apakah ingin memasukkan angka lagi? (y/n): ";
+        cin >> ulang;
+
+    } while (ulang == 'y' || ulang == 'Y');
+
+  
+
+
