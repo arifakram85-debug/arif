@@ -24,7 +24,7 @@ int main() {
 
     } while (ulang == 'y' || ulang == 'Y');
     
-    cout << "\n=== Hasil Akhir ===" << endl;
+    cout << "\n- Hasil Akhir -" << endl;
 
     cout << "Jumlah angka positif : " <<< positif << endl;
 
