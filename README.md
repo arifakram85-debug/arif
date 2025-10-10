@@ -23,6 +23,19 @@ int main() {
         cin >> ulang;
 
     } while (ulang == 'y' || ulang == 'Y');
+    
+    cout << "\n=== Hasil Akhir ===" << endl;
+
+    cout << "Jumlah angka positif : " <<< positif << endl;
+
+    cout << "Jumlah angka negatif : " <<< negatif << endl;
+
+    cout << "Jumlah angka nol :" << nol << endl;
+
+    cout << "\nTerima kasih telah menggunakan program ini!" << endl;
+
+    return 0;
+}
 
   
 
