@@ -26,9 +26,9 @@ int main() {
     
     cout << "\n- Hasil Akhir -" << endl;
 
-    cout << "Jumlah angka positif : " <<< positif << endl;
+    cout << "Jumlah angka positif : " << positif << endl;
 
-    cout << "Jumlah angka negatif : " <<< negatif << endl;
+    cout << "Jumlah angka negatif : " << negatif << endl;
 
     cout << "Jumlah angka nol :" << nol << endl;
 
